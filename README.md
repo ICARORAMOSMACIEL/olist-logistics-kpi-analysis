@@ -31,3 +31,24 @@ Projeto end-to-end de análise de dados e inteligência logística utilizando o 
 1. Clone o repositório:
 ```bash
 git clone [https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git](https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git)
+---
+
+## 📂 Estrutura do repositório
+
+```text
+olist-logistics-kpi-analysis/
+├── README.md
+├── src/
+│   ├── analise_logistica.py
+│   └── carregar_banco.py
+└── reports/
+    └── Relatorio_KPIs_Logisticos_Olist.xlsx
+```
+
+Execute a análise a partir da raiz do projeto:
+
+```bash
+python -m src.analise_logistica
+```
+
+O relatório gerado é salvo em `reports/`.

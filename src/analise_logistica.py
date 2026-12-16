@@ -378,6 +378,9 @@ ws_exec.column_dimensions['E'].width = 18
 ws_exec.column_dimensions['F'].width = 25
 ws_exec.column_dimensions['G'].width = 18
 
-file_path = "Relatorio_KPIs_Logisticos_Olist.xlsx"
+from pathlib import Path
+
+file_path = Path(__file__).resolve().parents[1] / "reports" / "Relatorio_KPIs_Logisticos_Olist.xlsx"
+file_path.parent.mkdir(parents=True, exist_ok=True)
 wb.save(file_path)
 print(f"Planilha gerada com sucesso: {file_path}")
