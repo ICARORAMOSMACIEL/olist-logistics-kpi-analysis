@@ -30,4 +30,5 @@ Projeto end-to-end de análise de dados e inteligência logística utilizando o 
 
 1. Clone o repositório:
 ```bash
-git clone [https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git](https://github.com/SEU_USUARIO/NOME_DO_REPOSITORIO.git)
+git clone https://github.com/ICARORAMOSMACIEL/olist-logistics-kpi-analysis.git
+cd olist-logistics-kpi-analysis
